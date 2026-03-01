@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Contato - Pet Shop Frida e Mel</title>
+</head>
+
+<body>
+
+    <header>
+        <h1>Contato - Pet Shop Frida e Mel</h1>
+        <nav>
+         <a href="index.html">Homepage</a>
+         <a href="produtos.html">Tabela de produtos</a>
+         <a href="contato.html">Entre em contato</a>   
+        </nav>
+<p>Preencha o formulário abaixo para falar conosco</p>
+            <hr>
+     </header>
+
+     <!-- Formulário principal-->
+     <form action="enviar.php" method="post">
+
+    <!-- Dados Pessoais-->
+
+    <fieldset>
+        <legend>Dados do Cliente</legend>
+
+        <label for="nome">Nome completo:</label><br>
+        <input type="text" id="nome" name="nome" placeholder="Digite seu nome aqui" required><br>
+
+        <label for="email">Email:</label><br>
+        <input type="email" id="email" name="email" placeholder="example@email.com" required><br>
+
+        <label for="telefone">Telefone:</label><br>
+        <input type="tel" id="telefone" name="telefone" placeholder="(00) 00000-0000"
+               pattern="[0-9() -]{10,15}" required><br>
+               
+        <label for="idade">Idade:</label><br>
+        <input type="number" id="idade" name="idade" min="12" max="100"><br><br>
+
+        <label for="nascimento">Data de Nascimento:</label><br>
+        <input type="date" id="nascimento" name="nascimento"><br><br>
+
+    </fieldset>
+
+    <br>
+
+    <!--Informações do Pet-->
+
+<fieldset>
+    <legend>Informações do Pet</legend>
+
+    <p>Tipo de animal:</p>
+    <input type="radio" id="cao" name="animal" value="cao">
+    <label for="cao">Cachorro</label>
+
+    <input type="radio" id="gato" name="animal" value="gato">
+    <label for="gato">Gato</label>
+
+    <input type="radio" id="passaro" name="animal" value="passaro">
+    <label for="passaro">Pássaro</label>
+
+    <input type="radio" id="outros" name="animal" value="outros">
+    <label for="outros">Outros</label>
+    <br><br>
+
+    <label for="porte">Porte do Animal:</label><br>
+    <select id="porte" name="porte">
+        <option value="">Selecione</option>
+        <option value="pequeno">Pequeno</option>
+        <option value="medio">Médio</option>
+        <option value="grande">Grande</option>
+    
+    </select>
+    <br><br>
+
+</fieldset>
+<br>
+
+<!--Serviços Desejados-->
+<fieldset>
+    <legend>Serviços de Interesse</legend>
+
+    <input type="checkbox" id="banho" name="servicos" value="banho">
+    <label for="banho">Banho</label><br>
+
+    <input type="checkbox" id="tosa" name="servicos" value="tosa">
+    <label for="tosa">Tosa</label><br>
+
+    <input type="checkbox" id="consulta" name="servicos" value="consulta">
+    <label for="consulta">Consulta</label><br>
+
+    <input type="checkbox" id="nutricionista" name="servicos" value="nutricionista">
+    <label for="nutricionista">Nutricionista</label><br>
+
+    </fieldset>
+
+    <br>
+
+    <!--Mensagem-->
+
+    <fieldset>
+        <legend>Mensagem</legend>
+
+        <label for="mensagem">Digite sua mensagem:</label><br>
+
+        <textarea id="mensagem" name="mensagem" rows="10" cols="200"
+                  placeholder="Escreva aqui sua dúvida,sugestão ou solicitação..." required></textarea>
+
+    
+
+    <br>
+
+    <!--Botões-->
+
+    <input type="submit" value="Enviar Formulário">
+    <input type="reset" value="Limpar Campos">
+
+
+</fieldset>
+
+     </form>
+
+     <footer>
+        <hr>
+        <p>Pet Shop Frida e Mel - Atendimento ao cliente</p>
+     </footer>
+
+
+
+
+</body>
+
+</html>
+
+
+
